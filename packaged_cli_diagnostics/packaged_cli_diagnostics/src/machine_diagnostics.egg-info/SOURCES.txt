@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/machine_diagnostics/__init__.py
+src/machine_diagnostics/cli.py
+src/machine_diagnostics/diagnostics.py
+src/machine_diagnostics.egg-info/PKG-INFO
+src/machine_diagnostics.egg-info/SOURCES.txt
+src/machine_diagnostics.egg-info/dependency_links.txt
+src/machine_diagnostics.egg-info/entry_points.txt
+src/machine_diagnostics.egg-info/requires.txt
+src/machine_diagnostics.egg-info/top_level.txt
+tests/test_diagnostics.py

@@ -1,0 +1,2 @@
+[console_scripts]
+machine-diagnostics = machine_diagnostics.cli:main
